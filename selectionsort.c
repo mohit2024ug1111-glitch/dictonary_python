@@ -1,5 +1,5 @@
 // selection sort = smallest element will placed left accordingly as the round increases 
-
+// hello word by mohit sati
 
 #include<stdio.h>
 void swap(int *a, int *b) {
